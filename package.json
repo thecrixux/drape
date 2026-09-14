@@ -1,6 +1,7 @@
 {
   "name": "drape",
   "version": "1.0.0",
+  "license": "UNLICENSED",
   "main": "index.ts",
   "dependencies": {
     "@gradio/client": "^2.3.0",
